@@ -26,13 +26,13 @@ export const siteConfig = {
   description:
     "Free open-source Next.js App Router & Tailwind v4 AI SaaS landing template. Upgrade to AetherKit Pro for the full AI Streaming Studio, credit metering, API keys, and Polar/Stripe webhooks.",
   creatorEmail: "hello@aetherkit.dev",
-  // Replace these two URLs once your Vercel demo & Polar.sh checkout are live:
-  proDemoUrl: "https://aetherkit-demo.vercel.app/dashboard/studio",
-  proCheckoutUrl: "https://polar.sh/your-handle/aetherkit-pro",
+  // Live Vercel demo & Polar.sh checkout links:
+  proDemoUrl: "https://aetherkit-pro.vercel.app/dashboard/studio",
+  proCheckoutUrl: "https://buy.polar.sh/polar_cl_v5n9aG02mY8p3MHQrz5ST46BoDYTPAkfWqLSJ3Kzh9z",
   announcement: {
     badge: "Free Open-Source Lite",
-    text: "Want the full AI Studio, API Keys & Polar Billing Dashboard? Upgrade to Pro",
-    href: "https://polar.sh/your-handle/aetherkit-pro",
+    text: "Want the full AI Studio, API Keys & Polar Billing Dashboard? Upgrade to Pro ($99)",
+    href: "https://buy.polar.sh/polar_cl_v5n9aG02mY8p3MHQrz5ST46BoDYTPAkfWqLSJ3Kzh9z",
   },
   navLinks: [
     { label: "Features", href: "/#features" },
