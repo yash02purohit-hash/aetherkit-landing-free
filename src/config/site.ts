@@ -30,8 +30,8 @@ export const siteConfig = {
   proDemoUrl: "https://aetherkit-pro.vercel.app/dashboard/studio",
   proCheckoutUrl: "https://buy.polar.sh/polar_cl_v5n9aG02mY8p3MHQrz5ST46BoDYTPAkfWqLSJ3Kzh9z",
   announcement: {
-    badge: "Free Open-Source Lite",
-    text: "Want the full AI Studio, API Keys & Polar Billing Dashboard? Upgrade to Pro ($99)",
+    badge: "15-Day Launch Offer",
+    text: "Get AetherKit Pro (Drizzle, Auth, Bearer API & AI Studio) for $49 — regularly $99",
     href: "https://buy.polar.sh/polar_cl_v5n9aG02mY8p3MHQrz5ST46BoDYTPAkfWqLSJ3Kzh9z",
   },
   navLinks: [

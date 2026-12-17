@@ -4,7 +4,7 @@ A clean, MIT-licensed **Next.js 15 + TypeScript + Tailwind CSS v4** AI SaaS mark
 
 > **Looking for the complete full-stack SaaS kit?**
 > - **[Explore the Live Pro Demo](https://aetherkit-pro.vercel.app/dashboard/studio)**
-> - **[Get AetherKit Pro (\$99)](https://buy.polar.sh/polar_cl_v5n9aG02mY8p3MHQrz5ST46BoDYTPAkfWqLSJ3Kzh9z)** for the AI Streaming Studio, credit metering dashboard, scoped API key management, and Polar.sh / Lemon Squeezy HMAC webhooks.
+> - **[Get AetherKit Pro (\$49 Launch Offer — regularly \$99)](https://buy.polar.sh/polar_cl_v5n9aG02mY8p3MHQrz5ST46BoDYTPAkfWqLSJ3Kzh9z)** for the AI Streaming Studio, Drizzle Postgres schema, Auth cookies, Bearer REST API, and Polar.sh / Lemon Squeezy HMAC webhooks.
 
 ---
 
