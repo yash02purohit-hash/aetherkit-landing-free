@@ -6,7 +6,7 @@ A clean, MIT-licensed **Next.js 15 + TypeScript + Tailwind CSS v4** AI SaaS mark
 
 > **Looking for the complete full-stack SaaS kit?**
 > - **[Explore the Live Pro Demo](https://aetherkit-pro.vercel.app/)** — Try AI Search, Streaming Studio, Admin Ops & Pricing Calculator with zero API keys
-> - **[Get AetherKit Pro v3.3.1 ($49 Launch Offer — regularly $99)](https://buy.polar.sh/polar_cl_v5n9aG02mY8p3MHQrz5ST46BoDYTPAkfWqLSJ3Kzh9z)** — One-time purchase, commercial license, instant `.zip` download
+> - **[Get AetherKit Pro v3.3.2 ($29 Founding Offer — regularly $99)](https://buy.polar.sh/polar_cl_v5n9aG02mY8p3MHQrz5ST46BoDYTPAkfWqLSJ3Kzh9z)** — First 10 buyers, one-time purchase, commercial license, instant `.zip` download
 
 ---
 
@@ -28,7 +28,7 @@ A clean, MIT-licensed **Next.js 15 + TypeScript + Tailwind CSS v4** AI SaaS mark
 
 ## Free Lite vs. AetherKit Pro (v3.3.1)
 
-| Feature | Free Lite (This Repo) | AetherKit Pro ($49 Launch Offer) |
+| Feature | Free Lite (This Repo) | AetherKit Pro ($29 Founding Offer) |
 | :--- | :---: | :---: |
 | High-Craft Landing Page & Hero Sandbox | Included | Included |
 | Monthly/Annual Pricing & Comparison Matrix | Included | Included |
